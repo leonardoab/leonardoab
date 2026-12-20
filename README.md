@@ -56,4 +56,5 @@ Desenvolvo sistemas web completos, do banco de dados à interface, com foco em *
 
 ### Contato
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-araujo-bezerra-4aa85311a/)
 [![E-mail](https://img.shields.io/badge/E--mail-leonardoab89%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:leonardoab89@gmail.com)
